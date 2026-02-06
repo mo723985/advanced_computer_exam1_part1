@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إختبار مهارات الحاسب - جداول البيانات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>إختبار مهارات الحاسب الآلي (Microsoft Excel)</h1>
+            <div id="exam-info" class="info-bar">
+                <span id="question-counter">السؤال 1 من 50</span>
+                <span id="timer"></span>
+            </div>
+        </header>
+
+        <main id="quiz-container">
+            <div id="question-body"></div>
+            
+            <div class="navigation">
+                <button id="prev-btn" onclick="prevQuestion()" disabled>السابق</button>
+                <button id="next-btn" onclick="nextQuestion()">التالي</button>
+                <button id="submit-btn" class="hidden" onclick="submitExam()">إنهاء الإختبار</button>
+            </div>
+        </main>
+
+        <section id="result-page" class="hidden">
+            <div class="result-card">
+                <h2>نتيجة الإختبار</h2>
+                <div class="score-details">
+                    <p>الدرجة الكلية: <span id="total-score"></span></p>
+                    <p>النسبة المئوية: <span id="percentage"></span>%</p>
+                    <p>التقدير: <span id="grade"></span></p>
+                </div>
+                <button onclick="showReview()">مراجعة الإجابات</button>
+            </div>
+        </section>
+
+        <section id="review-section" class="hidden">
+            <h2>مراجعة الأسئلة</h2>
+            <div id="review-container"></div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
